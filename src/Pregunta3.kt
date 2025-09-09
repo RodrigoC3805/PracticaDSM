@@ -1,5 +1,5 @@
 import kotlin.math.sqrt
-//Autor: Castillo Araujo Rodrigo Orlando
+
 fun sumaSerieNTerminos (n: Int): Double{
     var signo = 1
     var suma = 0.0

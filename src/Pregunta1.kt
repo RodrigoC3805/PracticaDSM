@@ -1,5 +1,5 @@
 import kotlin.math.floor
-//Autor: Castillo Araujo Rodrigo Orlando
+
 class Alumno (nombre: String, nota1: Int, nota2: Int, nota3: Int) {
     var nombre = "Juan"
     var nota1 = 0

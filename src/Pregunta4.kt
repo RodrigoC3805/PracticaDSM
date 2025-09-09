@@ -1,4 +1,4 @@
-//Autor: Castillo Araujo Rodrigo Orlando
+
 fun tiempoEncuentro (v1: Int, v2: Int, distancia: Int): Double{
     return distancia/(v1+v2).toDouble()
 }
